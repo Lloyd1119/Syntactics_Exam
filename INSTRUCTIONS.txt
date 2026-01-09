@@ -1,0 +1,58 @@
+TASK MANAGEMENT SYSTEM - EXECUTION INSTRUCTIONS
+
+=========================================
+1. SYSTEM REQUIREMENTS
+=========================================
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- MySQL Database
+
+=========================================
+2. SETUP STEPS
+=========================================
+
+STEP A: DATABASE
+1. Create a database named 'minidb'.
+
+STEP B: BACKEND (backend/ directory)
+1. Open terminal in the 'backend' folder.
+2. Run: composer install
+3. Run: php artisan key:generate
+4. Update .env file with your database credentials.
+5. Run: php artisan migrate:fresh --seed (This sets up tables and admin user).
+
+STEP C: FRONTEND (frontend/ directory)
+1. Open terminal in the 'frontend' folder.
+2. Run: npm install
+
+=========================================
+3. RUNNING THE APPLICATION
+=========================================
+
+You must run both commands simultaneously in separate terminal windows:
+
+BACKEND TERMINAL:
+cd backend
+php artisan serve
+
+FRONTEND TERMINAL:
+cd frontend
+npm run dev
+
+URL: The application will typically be at http://localhost:5173 (Vite) or http://127.0.0.1:8000.
+
+=========================================
+4. LOGIN CREDENTIALS
+=========================================
+Admin Account:
+- Email: admin@minidb.com
+- Password: password
+
+=========================================
+5. KEY FEATURES
+=========================================
+- Task Management with Filters and Search.
+- User and Role Management (Admin only).
+- Shadcn UI + Tailwind Styling.
+- Inertia.js (React) Frontend.
